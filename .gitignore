@@ -1,0 +1,46 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Package archives
+*.tgz
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Coverage and testing
+coverage/
+
+# Cache
+.cache/
+.vite/
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
