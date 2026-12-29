@@ -1,5 +1,5 @@
 import "./App.css";
-import { SnowEffect } from "snowfall-effect";
+import { SnowEffect } from "react-snowglide";
 
 const App = () => (
   <main className="container">

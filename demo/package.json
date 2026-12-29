@@ -12,7 +12,7 @@
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "snowfall-effect": "file:../snowfall-effect-1.0.0.tgz"
+    "react-snowglide": "^1.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

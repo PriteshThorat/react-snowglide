@@ -1,5 +1,5 @@
 {
-  "name": "snowfall-effect",
+  "name": "react-snowglide",
   "version": "1.0.0",
   "description": "",
   "license": "MIT",
@@ -18,12 +18,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/PriteshThorat/snowfall-effect.git"
+    "url": "https://github.com/PriteshThorat/react-snowglide.git"
   },
   "bugs": {
-    "url": "https://github.com/PriteshThorat/snowfall-effect/issues"
+    "url": "https://github.com/PriteshThorat/react-snowglide/issues"
   },
-  "homepage": "https://github.com/PriteshThorat/snowfall-effect#readme",
+  "homepage": "https://github.com/PriteshThorat/react-snowglide#readme",
   "scripts": {
     "build": "vite build",
     "prepublishOnly": "npm run build",
@@ -37,12 +37,15 @@
   },
   "keywords": [
     "react",
-    "reactjs",
-    "typescript",
-    "snow-effect",
+    "react-snowfall",
+    "snowfall",
+    "snow",
     "snow-animation",
+    "canvas",
     "animation",
-    "react-component"
+    "typescript",
+    "react-component",
+    "winter"
   ],
   "devDependencies": {
     "@testing-library/jest-dom": "^8.0.0",
