@@ -1,5 +1,5 @@
 import "./App.css";
-import { SnowEffect } from "snow-effect";
+import { SnowEffect } from "snowfall-effect";
 
 const App = () => (
   <main className="container">
