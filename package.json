@@ -1,5 +1,5 @@
 {
-  "name": "snow-effect",
+  "name": "snowfall-effect",
   "version": "1.0.0",
   "description": "",
   "license": "MIT",
@@ -16,6 +16,14 @@
   "files": [
     "dist"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PriteshThorat/snowfall-effect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PriteshThorat/snowfall-effect/issues"
+  },
+  "homepage": "https://github.com/PriteshThorat/snowfall-effect#readme",
   "scripts": {
     "build": "vite build",
     "prepublishOnly": "npm run build",
